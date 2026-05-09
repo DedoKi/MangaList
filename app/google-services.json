@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "860286678805",
+    "project_id": "mangalist-98481",
+    "storage_bucket": "mangalist-98481.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:860286678805:android:b820d651c78eeb14941b1c",
+        "android_client_info": {
+          "package_name": "com.dedoki.mangalist"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD5HFFOUNEoxSwVmVFu6s2TRQ17zU0ZtJM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

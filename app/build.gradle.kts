@@ -1,15 +1,15 @@
 plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.android)
-    alias(libs.plugins.google.gms.google.services)
+    alias(libs.plugins.google.services)
 }
 
 android {
-    namespace = "com.example.mangalist"
+    namespace = "com.dedoki.mangalist"
     compileSdk = 34
 
     defaultConfig {
-        applicationId = "com.example.mangalist"
+        applicationId = "com.dedoki.mangalist"
         minSdk = 24
         targetSdk = 34
         versionCode = 1
